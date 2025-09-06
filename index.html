@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>منصّة متاجر إلكترونية – تصميم فاتح</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f5f7fa;          /* خلفية فاتحة */
+      --card:#ffffff;        /* بطاقات بيضاء */
+      --muted:#606f89;       /* نص ثانوي */
+      --text:#1a1d23;        /* نص أساسي */
+      --brand:#4a90e2;       /* أزرق سماوي */
+      --brand-2:#9b6be8;     /* بنفسجي فاتح */
+      --stroke:#dfe3eb;      /* حدود فاتحة */
+      --radius:16px;
+      --shadow:0 6px 20px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:"Tajawal",sans-serif;
+      background:var(--bg); color:var(--text); line-height:1.7;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:1100px; margin:auto; padding:0 18px}
+    /* Navbar */
+    .nav{position:sticky; top:0; z-index:50; background:#fff; border-bottom:1px solid var(--stroke)}
+    .nav__row{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800}
+    .brand__logo{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2)); display:grid; place-items:center; color:#fff; font-weight:700}
+    .nav__links{display:flex; gap:18px}
+    .nav__links a{padding:6px 10px; border-radius:10px; color:var(--muted)}
+    .btn{border:1px solid var(--stroke); background:#fff; color:var(--text);
+      padding:10px 14px; border-radius:12px; cursor:pointer; box-shadow:var(--shadow)}
+    .btn--primary{background:var(--brand); border:none; color:#fff}
+    .btn--success{background:var(--brand-2); border:none; color:#fff}
+    /* Hero */
+    .hero{padding:72px 0 36px}
+    .hero__wrap{display:grid; grid-template-columns:1.1fr .9fr; gap:32px; align-items:center}
+    .tag{display:inline-flex; gap:8px; font-size:14px; color:#fff; background:var(--brand); padding:6px 10px; border-radius:999px}
+    .hero h1{margin:14px 0 12px; font-size:38px; line-height:1.2}
+    .hero p{color:var(--muted); margin:0 0 18px}
+    .hero__actions{display:flex; gap:10px; flex-wrap:wrap}
+    .hero__mock{height:300px; border-radius:var(--radius); border:1px dashed var(--stroke); background:#f0f3f9; display:grid; place-items:center; color:var(--muted)}
+    /* Sections */
+    .section{padding:38px 0}
+    .section h2{font-size:28px; margin:0 0 14px}
+    .muted{color:var(--muted)}
+    .grid{display:grid; gap:14px}
+    .grid--3{grid-template-columns:repeat(3,1fr)}
+    .card{background:var(--card); border:1px solid var(--stroke); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)}
+    .icon{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;margin-bottom:8px;background:var(--brand);color:#fff}
+    /* Products */
+    .products{display:grid; gap:14px; grid-template-columns:repeat(4,1fr)}
+    .product{background:var(--card); border:1px solid var(--stroke); border-radius:14px; overflow:hidden; box-shadow:var(--shadow)}
+    .product__img{aspect-ratio:4/3; background:#f0f3f9; display:grid; place-items:center; color:var(--muted)}
+    .product__body{padding:12px}
+    .price{display:flex; gap:8px; align-items:center}
+    .price del{color:#a0a8b8}
+    /* Footer */
+    .footer{padding:32px 0; color:var(--muted); border-top:1px solid var(--stroke)}
+    @media (max-width:900px){.hero__wrap{grid-template-columns:1fr}.products{grid-template-columns:repeat(2,1fr)}.grid--3{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__row">
+      <a class="brand" href="#">
+        <div class="brand__logo">و</div>
+        <span>متاجر إلكترونية</span>
+      </a>
+      <nav class="nav__links">
+        <a href="#features">المميزات</a>
+        <a href="#products">منتجات</a>
+        <a href="#pricing">الأسعار</a>
+      </nav>
+      <div class="nav__cta">
+        <a class="btn" href="#pricing">جرب مجاناً</a>
+        <a class="btn btn--primary" href="#">ابدأ الآن</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero container">
+    <div class="hero__wrap">
+      <div>
+        <span class="tag">سهولة • سرعة • بساطة</span>
+        <h1>أنشئ متجرك الإلكتروني بواجهة <span style="color:var(--brand)">بسيطة</span> وتجربة <span style="color:var(--brand-2)">مريحة</span></h1>
+        <p>تصميم فاتح يركز على سهولة الاستخدام وتجربة مرنة للعملاء.</p>
+        <div class="hero__actions">
+          <a class="btn btn--success" href="#pricing">ابدأ الآن</a>
+          <a class="btn" href="#products">شاهد المنتجات</a>
+        </div>
+      </div>
+      <div class="hero__mock">
+        <span>معاينة التصميم</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="section container">
+    <h2>المميزات</h2>
+    <div class="grid grid--3">
+      <div class="card"><div class="icon">⚡</div><strong>إطلاق سريع</strong><p class="muted">إعداد متجرك بدقائق فقط.</p></div>
+      <div class="card"><div class="icon">🛒</div><strong>واجهة بسيطة</strong><p class="muted">عرض المنتجات بدون تعقيد.</p></div>
+      <div class="card"><div class="icon">📈</div><strong>قابل للتوسع</strong><p class="muted">سهولة الربط مع Next.js أو قواعد بيانات.</p></div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section container">
+    <h2>نماذج منتجات</h2>
+    <div class="products">
+      <div class="product"><div class="product__img">صورة</div><div class="product__body"><strong>منتج ١</strong><p class="muted">وصف قصير</p><div class="price"><strong>$20</strong> <del>$30</del></div></div></div>
+      <div class="product"><div class="product__img">صورة</div><div class="product__body"><strong>منتج ٢</strong><p class="muted">وصف قصير</p><div class="price"><strong>$15</strong> <del>$25</del></div></div></div>
+      <div class="product"><div class="product__img">صورة</div><div class="product__body"><strong>منتج ٣</strong><p class="muted">وصف قصير</p><div class="price"><strong>$10</strong> <del>$18</del></div></div></div>
+      <div class="product"><div class="product__img">صورة</div><div class="product__body"><strong>منتج ٤</strong><p class="muted">وصف قصير</p><div class="price"><strong>$8</strong> <del>$12</del></div></div></div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="section container">
+    <h2>الأسعار</h2>
+    <div class="grid grid--3">
+      <div class="card"><h3>مجاني</h3><p class="muted">للتجربة</p></div>
+      <div class="card"><h3>احترافي</h3><p class="muted">أفضل خيار للمتاجر</p></div>
+      <div class="card"><h3>شركات</h3><p class="muted">حلول مخصصة</p></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container" style="display:flex; justify-content:space-between; flex-wrap:wrap">
+      <div>© 2025 منصة متاجر</div>
+      <div style="display:flex; gap:12px"><a href="#">الخصوصية</a><a href="#">الشروط</a></div>
+    </div>
+  </footer>
+</body>
+</html>
